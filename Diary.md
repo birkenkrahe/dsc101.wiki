@@ -1,11 +1,11 @@
 
 # Table of Contents
 
-1.  [Sunday, 11 July 2021 - GitHub](#org3136ca1)
+1.  [Sunday, 11 July 2021 - GitHub](#orgd67794d)
 
 
 
-<a id="org3136ca1"></a>
+<a id="orgd67794d"></a>
 
 # Sunday, 11 July 2021 - GitHub
 
@@ -26,7 +26,25 @@ Instead of a forum, students can raise `Issues` in GitHub for
 discussion. This is just as good as a forum - except that the
 infrastructure is not protected and private. But this also helps to
 teach the students netiquette and data literacy when being online in a
-professional capacity. Next stop: syllabus!
+professional capacity. 
+
+Came back from Hamburg yesterday (family good-bye). Interesting
+conversation with a taxi driver on the way from the train station: he
+does not own a phone and entrusts anything personal only to
+handwritten notes. If he wants to share something personal with his
+friends or family at a distance, he writes a letter by hand and mails
+it via "snail mail" as it used to be called (does it still?). He's
+been "radicalized" in a way by media reports and books like this one
+by Harvard's Carissa Veliz, "[Privacy is Power: Why and How You Should
+Take Back Control of Your Data](https://www.harvard.com/book/privacy_is_power/)"<sup><a id="fnr.3" class="footref" href="#fn.3">3</a></sup>. This made me think, once again,
+that it might be neat to focus on cybersecurity and create a course
+offering a couple of terms down the line. I recently read this 2020
+book on "[Cyber Warfare-Truth, Tactics, and Strategies](https://www.packtpub.com/product/cyber-warfare-truth-tactics-and-strategies/9781839216992)", which is far
+out, in some areas. Also interesting: AI and Cybersecurity, which is
+an active area of industry (see e.g. [at IBM](https://www.ibm.com/security/artificial-intelligence)), and which I will discuss
+in the AI seminar, also in this term.
+
+Next stop: syllabus!
 
 
 # Footnotes
@@ -34,5 +52,8 @@ professional capacity. Next stop: syllabus!
 <sup><a id="fn.1" href="#fnr.1">1</a></sup> Though the wiki pages cannot be added, they have to be exported
 into Markdown, which is a bit of work. Note to self: automate workflow!
 
-<sup><a id="fn.2" href="#fnr.2">2</a></sup> Org-mode insight: to switch off automatic replacement of sub/superscripts, add the
-line `#+OPTIONS: ^:nil` at startup.
+<sup><a id="fn.2" href="#fnr.2">2</a></sup> Org-mode insight: to switch off automatic replacement of
+sub/superscripts, add the line `#+OPTIONS: ^:nil` at startup.
+
+<sup><a id="fn.3" href="#fnr.3">3</a></sup> An excerpt from this book might become an assignment for this
+course and/or for the AI seminar.
