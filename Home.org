@@ -1,7 +1,0 @@
-Welcome to the dsc101 wiki!
-
-Place for irregular term diary postings, FAQs and other stuff.
-
-* [[https://github.com/birkenkrahe/dsc101/wiki/Term-diary][Term diary]]
-* Frequently Asked Questions
-
