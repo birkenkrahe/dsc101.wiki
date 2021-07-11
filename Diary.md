@@ -1,11 +1,11 @@
 
 # Table of Contents
 
-1.  [Sunday, 11 July 2021 - GitHub](#orgb546850)
+1.  [Sunday, 11 July 2021 - GitHub](#org31792ba)
 
 
 
-<a id="orgb546850"></a>
+<a id="org31792ba"></a>
 
 # Sunday, 11 July 2021 - GitHub
 
@@ -16,9 +16,7 @@ platform. Another plus - just discovered that Emacs Org-mode renders
 as Markdown automatically<sup><a id="fnr.1" class="footref" href="#fn.1">1</a></sup>. 
 
 Figured out how to link the GitHub remote repository (`master`) and
-the local repo (`origin`) and updat#+TITLE:GitHub DSC 101 Diary Fall 2021 
-
-e the remote repo from the command
+the local repo (`origin`) and update the remote repo from the command
 line. In the end, however, I resorted to drag-and-drop addition of the
 org-file in question ([1\_overview.org](https://github.com/birkenkrahe/dsc101/blob/main/1_overview/1_overview.org)), because I could not update the
 file inside the `1_overview` directory remotely. The best (fastest)
