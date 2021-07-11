@@ -1,0 +1,1 @@
+This is the term diary. I post stuff here whenever I feel like it. For example when I'm feeling elated or overwhelmed or when I'm in a sharing mood but want to protect you from being swamped with extra email. There is no particular reason to read this. You can raise issues all the same.
