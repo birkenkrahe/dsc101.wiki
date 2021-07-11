@@ -1,0 +1,31 @@
+
+# Table of Contents
+
+1.  [Sunday, 11 July 2021 - GitHub](#orge2cd071)
+
+
+<a id="orge2cd071"></a>
+
+# Sunday, 11 July 2021
+
+Opted for GitHub as the course platform since I may be arriving too
+late to get up to scratch with Lyon's "Schoology" platform. Pro:
+opportunity to include Git and GitHub in the course. Con: separate
+platform. Another plus - just discovered that Emacs Org-mode renders
+as Markdown automatically<sup><a id="fnr.1" class="footref" href="#fn.1">1</a></sup>. 
+
+Figured out how to link the GitHub remote repository (`master`) and
+the local repo (`origin`) and update the remote repo from the command
+line.
+
+Instead of a forum, students can raise `Issues` in GitHub for
+discussion. This is just as good as a forum - except that the
+infrastructure is not protected and private. But this also helps to
+teach the students netiquette and data literacy when being online in a
+professional capacity. Next stop: syllabus!
+
+
+# Footnotes
+
+<sup><a id="fn.1" href="#fnr.1">1</a></sup> Though the wiki pages cannot be added, they have to be exported
+into Markdown, which is a bit of work. Note to self: automate workflow!
