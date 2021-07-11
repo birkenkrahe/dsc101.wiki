@@ -1,13 +1,13 @@
 
 # Table of Contents
 
-1.  [Sunday, 11 July 2021 - GitHub](#orgd67794d)
+1.  [Sunday, 11 July 2021 - GitHub & Cybersecurity](#orgf5c8be8)
 
 
 
-<a id="orgd67794d"></a>
+<a id="orgf5c8be8"></a>
 
-# Sunday, 11 July 2021 - GitHub
+# Sunday, 11 July 2021 - GitHub & Cybersecurity
 
 Opted for GitHub as the course platform since I may be arriving too
 late to get up to scratch with Lyon's "Schoology" platform. Pro:
