@@ -1,12 +1,12 @@
 
 # Table of Contents
 
-1.  [Sunday, 11 July 2021 - GitHub](#orge2cd071)
+1.  [Sunday, 11 July 2021 - GitHub](#org15a7393)
 
 
-<a id="orge2cd071"></a>
+<a id="org15a7393"></a>
 
-# Sunday, 11 July 2021
+# Sunday, 11 July 2021 - GitHub
 
 Opted for GitHub as the course platform since I may be arriving too
 late to get up to scratch with Lyon's "Schoology" platform. Pro:
@@ -16,7 +16,10 @@ as Markdown automatically<sup><a id="fnr.1" class="footref" href="#fn.1">1</a></
 
 Figured out how to link the GitHub remote repository (`master`) and
 the local repo (`origin`) and update the remote repo from the command
-line.
+line. In the end, however, I resorted to drag-and-drop addition of the
+org-file in question ([1<sub>overview.org</sub>](https://github.com/birkenkrahe/dsc101/blob/main/1_overview/1_overview.org)), because I could not update the
+file inside the `1_overview` directory remotely. The best (fastest)
+solution would be to set up remote services using Emacs' [magit](https://magit.vc/).
 
 Instead of a forum, students can raise `Issues` in GitHub for
 discussion. This is just as good as a forum - except that the
