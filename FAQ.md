@@ -1,18 +1,13 @@
 
-# Table of Contents
-
-1.  [Frequently Asked Questions](#orgeab405f)
-    1.  [How should you read?](#orgd004a09)
-
-
-<a id="orgeab405f"></a>
-
 # Frequently Asked Questions
 
+1.  [How should you read?](#orgcd9af85)
 
-<a id="orgd004a09"></a>
 
-## How should you read?
+
+<a id="orgcd9af85"></a>
+
+# How should you read?
 
 There are different ways to read a demanding text. Since I
 systematize everything, let me try to systematize this for you,
