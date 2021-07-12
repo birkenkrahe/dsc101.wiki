@@ -1,13 +1,16 @@
 
 # Table of Contents
 
-1.  [Sunday, 11 July 2021 - GitHub & Cybersecurity](#orgf5c8be8)
+1.  [Sunday, 11 July 2021 - GitHub & Cybersecurity](#org33f9e3f)
 
 
 
-<a id="orgf5c8be8"></a>
+<a id="org33f9e3f"></a>
 
 # Sunday, 11 July 2021 - GitHub & Cybersecurity
+
+
+## GitHub
 
 Opted for GitHub as the course platform since I may be arriving too
 late to get up to scratch with Lyon's "Schoology" platform. Pro:
@@ -27,6 +30,9 @@ discussion. This is just as good as a forum - except that the
 infrastructure is not protected and private. But this also helps to
 teach the students netiquette and data literacy when being online in a
 professional capacity. 
+
+
+## Cybersecurity
 
 Came back from Hamburg yesterday (family good-bye). Interesting
 conversation with a taxi driver on the way from the train station: he
