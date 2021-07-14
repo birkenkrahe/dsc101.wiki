@@ -125,13 +125,6 @@ Here is a [short tutorial](https://www.statology.org/how-to-plot-multiple-lines-
 <td class="org-left">extract vector from `data.frame`</td>
 </tr>
 
-
-<tr>
-<td class="org-left">`<-`</td>
-<td class="org-left">assign right hand to left hand side</td>
-</tr>
-
-
 <tr>
 <td class="org-left">`plot()`</td>
 <td class="org-left">draw scatter plot</td>
