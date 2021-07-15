@@ -27,7 +27,7 @@ clients (see figure [5](#orgc79ff20)).
 
 I added this to the other two data science workflow images that I
 already had in the lecture. And I added yet another one (see figure
-[7](#org6fbe320)), from a recent book on data analytics<sup><a id="fnr.1" class="footref" href="#fn.1">1</a></sup>:
+[7](#org6fbe320)), from a recent book on data analytics<sup><a id="fnr.1" class="footref" href="#fn.1">1</a></sup>. I really like how everything comes back and returns to the "real world" here, and the feedback loop provided by the data analysis "pipeline".
 
 ![img](https://github.com/birkenkrahe/dsc101/blob/main/wiki/ds_workflow.jpg)
 
