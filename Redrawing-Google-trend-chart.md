@@ -1,3 +1,5 @@
+# Redrawing Google trend chart (07/13/2021)
+
 Spent an afternoon rekindling some skills. Mean to show this during
 the introduction to datascience lecture but I probably won't get
 to. All of this started with this [infographic](https://trends.google.com/trends/explore?date=all&q=data%20science,machine%20learning) from Google's trend
